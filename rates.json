@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-25",
+  "currency": "PKR",
+  "source": "Pakistan Bullion / Karachi Sarafa Trend",
+  "gold24kPerTola": 398500,
+  "gold22kPerTola": 365292,
+  "gold21kPerTola": 348688,
+  "gold18kPerTola": 298875,
+  "silverPerTola": 4724,
+  "localPremiumPercent": {
+    "gold": 5.9,
+    "silver": 7.2
+  }
+}
